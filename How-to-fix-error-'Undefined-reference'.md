@@ -1,5 +1,3 @@
-# How to fix error 'Undefined reference'
-
 Readers who managed to work their way through chapter 1, may get stuck on chapter 2, with the compiler giving this error:
 ```
 htpataic/main.c:17: undefined reference to `parseAndExecute'
@@ -22,7 +20,7 @@ but [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) users may benefit
 ## GNU/Linux, command line
 
 This is the recommended way of working, especially in later chapters, where additional GNU tooling is used.
-Being a Windows users is hardly an excuse; install [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux).
+Being a Windows user is hardly an excuse; install [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux).
 
 - Command to build: `make`
 - Command to run: `./lilcave`
